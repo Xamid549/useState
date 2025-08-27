@@ -1,0 +1,111 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.container{
+    max-width: 1220px;
+    margin: 0 auto;
+}
+
+header{
+    padding: 50px 0;
+    border-bottom: black 1px solid;
+    margin-bottom: 30px;
+}
+
+.kalk{
+    display: flex;
+    align-items: center;
+    gap: 60px;
+    margin-top: 30px;
+}
+
+
+.kalk button{
+    width: 71px;
+    height: 40px;
+    border-radius: 10px;
+    border: none;
+    background: #D9D9D9;
+font-weight: 700;
+font-style: Bold;
+font-size: 24px;
+line-height: 100%;
+letter-spacing: 0%;
+}
+.kalk h1{
+font-weight: 700;
+font-style: Bold;
+font-size: 30px;
+line-height: 100%;
+letter-spacing: 0%;
+
+}
+
+main{
+    padding: 50px 0;
+    
+}
+main p{
+font-weight: 400;
+font-style: Regular;
+font-size: 18px;
+line-height: 100%;
+letter-spacing: 0%;
+padding: 30px 0;
+
+}
+main .btn_box{
+   margin-top: 30px;
+   display: flex;
+   align-items: center;
+   gap: 50px;
+}
+
+.btn{
+    background: #000000;
+    width: 120px;
+    height: 40px;
+    border-radius: 10px;
+    color: white;
+    border: none;
+}
+.btn2{
+    background: #5775F7;
+    width: 120px;
+    height: 40px;
+    border-radius: 10px;
+    color: white;
+    border: none;
+}
+
+.mars{
+    border-bottom: black 1px solid;
+        padding-bottom: 60px;
+
+}
+
+
+section h1{
+font-weight: 700;
+font-style: Bold;
+font-size: 24px;
+line-height: 100%;
+letter-spacing: 0%;
+}
+
+.ron{
+    padding: 50px 0;
+}
+.ron input{
+    width: 263px;
+    height: 34px;
+    border: 1px solid #000000;
+    border-radius: 14px;
+    margin: 30px 0;
+    outline: none;
+    padding: 10px;
+
+}
+
